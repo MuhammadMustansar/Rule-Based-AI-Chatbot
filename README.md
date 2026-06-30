@@ -379,24 +379,6 @@ For questions about this implementation:
 
 ---
 
-## 🎓 DecodeLabs Certification Path
-
-This is **Project 1** in the AI Engineer training track:
-
-1. ✅ **Project 1: Rule-Based AI Chatbot** (COMPLETE)
-   - Master: Control flow, logic, dictionaries
-
-2. **Project 2: Semantic Matching** (Coming Next)
-   - Learn: Vector embeddings, similarity search
-
-3. **Project 3: LLM Integration** (Later)
-   - Master: Prompt engineering, API integration
-
-4. **Project 4: Full AI System** (Advanced)
-   - Build: Production-grade AI application
-
----
-
 ## 📊 Implementation Statistics
 
 ```
@@ -446,10 +428,6 @@ Documentation:              4 comprehensive files
 
 ---
 
-**Made with ❤️ by Claude for DecodeLabs**
-*Batch 2026 Industrial Training Kit | Project 1: Complete*
-
----
 
 ## Quick Links
 
